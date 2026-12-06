@@ -3,6 +3,30 @@
    "ios_app_store_link":"",
    "sticker_packs":[
       {
+         "identifier":"kit2627a",
+         "name":"Kit Home 2026-27",
+         "animated_sticker_pack":false,
+         "stickers":"29"
+      },      
+      {
+         "identifier":"kit2627b",
+         "name":"Kit Away 2026-27",
+         "animated_sticker_pack":false,
+         "stickers":"29"
+      },      
+      {
+         "identifier":"kit2627a",
+         "name":"Kit Third 2026-27",
+         "animated_sticker_pack":false,
+         "stickers":"29"
+      },      
+      {
+         "identifier":"kit2627a",
+         "name":"Kit Fourth 2026-27",
+         "animated_sticker_pack":false,
+         "stickers":"29"
+      },                        
+      {
          "identifier":"kit2425a1",
          "name":"Camisola 24-25 (1)",
          "animated_sticker_pack":false,

@@ -3,6 +3,18 @@
    "ios_app_store_link":"",
    "sticker_packs":[
       {
+         "identifier":"team2627a",
+         "name":"Jogadores 2026-27 (1)",
+         "animated_sticker_pack":false,
+         "stickers":"27"
+      },
+      {
+         "identifier":"team2627b",
+         "name":"Jogadores 2026-27 (2)",
+         "animated_sticker_pack":false,
+         "stickers":"28"
+      },      
+      {
          "identifier":"clubworldcup2025porto1a",
          "name":"Team Club World Cup 2025 (1)",
          "animated_sticker_pack":false,
